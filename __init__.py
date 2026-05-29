@@ -1,0 +1,1 @@
+# astrbot_plugin_user_persona_bind

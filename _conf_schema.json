@@ -1,0 +1,7 @@
+{
+  "admin_users": {
+    "type": "list",
+    "default": [],
+    "description": "管理员用户ID列表（sender_id），留空表示不限制"
+  }
+}

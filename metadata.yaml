@@ -1,0 +1,5 @@
+name: astrbot_plugin_user_persona_bind
+desc: 用户人格绑定插件——让不同用户永久绑定不同人格，用户 A 始终用人格 A，用户 B 始终用人格 B
+author: lveyue
+version: 1.0.0
+repo: https://github.com/lveyue/astrbot_plugin_user_persona_bind
